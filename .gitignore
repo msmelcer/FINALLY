@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment (commit .env.example instead)
+.env
+
+# Runtime database (db/ directory itself is kept via .gitkeep)
+db/*.db
+
+# Frontend
+node_modules/
+.next/
+out/
